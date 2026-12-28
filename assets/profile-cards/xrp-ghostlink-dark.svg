@@ -1,0 +1,10 @@
+<svg width="420" height="140" viewBox="0 0 420 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">XRP Ghostlink</title>
+  <desc id="desc">DIY Raspberry Pi travel router prototype for saved Wi-Fi and Tailscale exit-node routing.</desc>
+  <rect x="1" y="1" width="418" height="138" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <text x="20" y="34" fill="#E6EDF3" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">xrp-ghostlink</text>
+  <text x="20" y="60" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="13">DIY Raspberry Pi travel router prototype for</text>
+  <text x="20" y="78" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="13">saved Wi-Fi and Tailscale exit-node routing.</text>
+  <circle cx="24" cy="112" r="5" fill="#89E051"/>
+  <text x="36" y="117" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="12">Shell / Travel Router Prototype</text>
+</svg>
